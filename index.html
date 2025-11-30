@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Разговорный Английский — Онлайн</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Изучение разговорного английского</h1>
+  <nav>
+    <a href="#login">Вход</a>
+    <a href="#games">Мини‑игры</a>
+    <a href="#profile">Профиль</a>
+  </nav>
+</header>
+
+<section id="login" class="card">
+  <h2>Вход в личный кабинет</h2>
+  <input id="email" type="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Пароль">
+  <button onclick="login()">Войти</button>
+</section>
+
+<section id="games" class="card">
+  <h2>Мини‑игры</h2>
+  <button onclick="startGame()">Начать игру «Выбери перевод»</button>
+  <div id="gameArea"></div>
+</section>
+
+<section id="profile" class="card">
+  <h2>Профиль</h2>
+  <p id="profileData">Не авторизован</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
